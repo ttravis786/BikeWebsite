@@ -1,0 +1,526 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>VoltKit — Turn Any Bike Electric in Minutes</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="nav" id="nav">
+    <div class="nav-inner">
+      <a href="#" class="logo">⚡ VoltKit</a>
+      <ul class="nav-links">
+        <li><a href="#how-it-works">How It Works</a></li>
+        <li><a href="#features">Features</a></li>
+        <li><a href="#kits">Kits</a></li>
+        <li><a href="#reviews">Reviews</a></li>
+        <li><a href="#faq">FAQ</a></li>
+      </ul>
+      <a href="#kits" class="btn btn-nav">Shop Now</a>
+      <button class="hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <div class="mobile-menu" id="mobile-menu">
+      <a href="#how-it-works">How It Works</a>
+      <a href="#features">Features</a>
+      <a href="#kits">Kits</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#faq">FAQ</a>
+      <a href="#kits" class="btn btn-primary">Shop Now</a>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-content">
+      <div class="badge">🇬🇧 Free UK Delivery on all orders</div>
+      <h1>Turn <em>Any</em> Bike Electric<br />in Under 10 Minutes.</h1>
+      <p class="hero-sub">The VoltKit clips to your front wheel and handlebar. No tools required. No permanent modifications. Remove it in seconds whenever you want a normal ride.</p>
+      <div class="hero-ctas">
+        <a href="#kits" class="btn btn-primary btn-lg">See the Kits</a>
+        <a href="#how-it-works" class="btn btn-ghost btn-lg">Watch How It Works ▶</a>
+      </div>
+      <div class="hero-trust">
+        <span>⭐⭐⭐⭐⭐ 4.9 / 5 from 2,400+ UK riders</span>
+        <span>·</span>
+        <span>✅ 2-Year Warranty</span>
+        <span>·</span>
+        <span>🔋 30-day battery guarantee</span>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="bike-mockup">
+        <div class="bike-glow"></div>
+        <svg class="bike-svg" viewBox="0 0 480 320" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <!-- Rear wheel -->
+          <circle cx="360" cy="230" r="75" stroke="#334155" stroke-width="8"/>
+          <circle cx="360" cy="230" r="60" stroke="#475569" stroke-width="2" stroke-dasharray="8 6"/>
+          <circle cx="360" cy="230" r="12" fill="#0ea5e9"/>
+          <!-- Front wheel with VoltKit motor highlight -->
+          <circle cx="120" cy="230" r="75" stroke="#334155" stroke-width="8"/>
+          <circle cx="120" cy="230" r="60" stroke="#475569" stroke-width="2" stroke-dasharray="8 6"/>
+          <circle cx="120" cy="230" r="18" fill="#0ea5e9" opacity="0.9"/>
+          <circle cx="120" cy="230" r="26" stroke="#38bdf8" stroke-width="3" opacity="0.6"/>
+          <!-- VoltKit motor ring glow -->
+          <circle cx="120" cy="230" r="38" stroke="#7dd3fc" stroke-width="2" opacity="0.4" stroke-dasharray="4 4"/>
+          <!-- Frame -->
+          <line x1="360" y1="230" x2="240" y2="120" stroke="#64748b" stroke-width="10" stroke-linecap="round"/>
+          <line x1="240" y1="120" x2="120" y2="230" stroke="#64748b" stroke-width="10" stroke-linecap="round"/>
+          <line x1="240" y1="120" x2="300" y2="230" stroke="#64748b" stroke-width="10" stroke-linecap="round"/>
+          <line x1="300" y1="230" x2="360" y2="230" stroke="#64748b" stroke-width="10" stroke-linecap="round"/>
+          <line x1="300" y1="230" x2="240" y2="160" stroke="#64748b" stroke-width="8" stroke-linecap="round"/>
+          <!-- Seat post -->
+          <line x1="300" y1="230" x2="290" y2="145" stroke="#64748b" stroke-width="8" stroke-linecap="round"/>
+          <rect x="270" y="138" width="40" height="10" rx="5" fill="#64748b"/>
+          <!-- Handlebars -->
+          <line x1="240" y1="120" x2="230" y2="90" stroke="#64748b" stroke-width="8" stroke-linecap="round"/>
+          <line x1="210" y1="88" x2="250" y2="88" stroke="#64748b" stroke-width="8" stroke-linecap="round"/>
+          <!-- Battery pack on handlebar area (highlighted) -->
+          <rect x="175" y="76" width="60" height="22" rx="6" fill="#0ea5e9"/>
+          <rect x="175" y="76" width="60" height="22" rx="6" stroke="#38bdf8" stroke-width="2"/>
+          <text x="205" y="91" text-anchor="middle" fill="white" font-size="9" font-weight="bold">BATTERY</text>
+          <!-- Pedals -->
+          <circle cx="300" cy="230" r="14" stroke="#475569" stroke-width="6"/>
+          <line x1="286" y1="230" x2="272" y2="240" stroke="#475569" stroke-width="6" stroke-linecap="round"/>
+          <line x1="314" y1="230" x2="328" y2="220" stroke="#475569" stroke-width="6" stroke-linecap="round"/>
+          <!-- Label -->
+          <text x="120" y="283" text-anchor="middle" fill="#38bdf8" font-size="11" font-weight="600">VoltKit Motor Hub</text>
+          <text x="205" y="68" text-anchor="middle" fill="#38bdf8" font-size="11" font-weight="600">Clip-On Battery</text>
+          <!-- Connector cable -->
+          <path d="M175 87 Q155 100 148 200" stroke="#38bdf8" stroke-width="2" stroke-dasharray="5 4" opacity="0.7"/>
+        </svg>
+        <div class="volt-badge">Installs in &lt;10 min</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SOCIAL PROOF BAR -->
+  <div class="proof-bar">
+    <div class="proof-inner">
+      <span>As seen in</span>
+      <span class="press">BBC News</span>
+      <span class="press">Which?</span>
+      <span class="press">Cycling Weekly</span>
+      <span class="press">The Guardian</span>
+      <span class="press">BikeRadar</span>
+    </div>
+  </div>
+
+  <!-- HOW IT WORKS -->
+  <section class="section" id="how-it-works">
+    <div class="container">
+      <h2 class="section-title">Three Steps. Zero Hassle.</h2>
+      <p class="section-sub">We designed VoltKit so that anyone — regardless of technical ability — can convert their bike in a single afternoon.</p>
+      <div class="steps">
+        <div class="step">
+          <div class="step-num">1</div>
+          <div class="step-icon">🔧</div>
+          <h3>Swap the Front Wheel</h3>
+          <p>Remove your existing front wheel and replace it with the VoltKit motor wheel. It fits any standard quick-release or thru-axle fork. No drilling, no cutting.</p>
+        </div>
+        <div class="step">
+          <div class="step-num">2</div>
+          <div class="step-icon">🔋</div>
+          <h3>Clip On the Battery</h3>
+          <p>The compact battery pod clips onto your handlebar stem using our tool-free magnetic bracket. Run the slim cable down the fork and plug in. Done.</p>
+        </div>
+        <div class="step">
+          <div class="step-num">3</div>
+          <div class="step-icon">🚴</div>
+          <h3>Ride &amp; Remove Freely</h3>
+          <p>Press the power button and go. When you want a normal ride, unclip the battery and wheel in seconds — no tools needed.</p>
+        </div>
+      </div>
+      <div class="install-video-placeholder">
+        <div class="play-btn">▶</div>
+        <p>Watch the 90-second install video</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURES -->
+  <section class="section section-alt" id="features">
+    <div class="container">
+      <h2 class="section-title">Built Around Your Life</h2>
+      <p class="section-sub">Every decision we made was with a UK commuter or weekend rider in mind.</p>
+      <div class="features-grid">
+        <div class="feature-card">
+          <div class="feature-icon">⚡</div>
+          <h3>Pedal-Assist + Throttle</h3>
+          <p>Smooth torque-sensor pedal assist at 3 levels, plus an optional thumb throttle for those steep hills.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">🌧️</div>
+          <h3>IP65 Weatherproof</h3>
+          <p>Rated for British weather. Ride through rain, mud, and puddles without worry.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">📱</div>
+          <h3>VoltKit App</h3>
+          <p>Connect via Bluetooth. Track range, speed, battery health, and lock your kit remotely from your phone.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">⚖️</div>
+          <h3>2.4 kg Total Weight</h3>
+          <p>Our lightest kit yet. The motor wheel and battery combined weigh less than a bag of sugar.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">🔒</div>
+          <h3>Anti-Theft Lock Mode</h3>
+          <p>Activate lock mode from the app. If the wheel moves without your permission, your phone gets an instant alert.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">🔌</div>
+          <h3>USB-C Fast Charging</h3>
+          <p>Charge to 80% in 90 minutes with any USB-C PD charger — including your laptop brick.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">🚲</div>
+          <h3>Fits 99% of Bikes</h3>
+          <p>Works with 26", 27.5", 700c, and 29" wheels. Road, hybrid, mountain, folding — we've got you covered.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">🛡️</div>
+          <h3>UK-Legal 250W Motor</h3>
+          <p>Fully road-legal under UK EAPC regulations. No registration, no licence, no insurance required.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- KITS / PRICING -->
+  <section class="section" id="kits">
+    <div class="container">
+      <h2 class="section-title">Choose Your Kit</h2>
+      <p class="section-sub">All kits include the motor wheel, battery, handlebar bracket, cable set, and quick-start guide. Free next-day delivery across the UK.</p>
+      <div class="pricing-grid">
+
+        <div class="pricing-card">
+          <div class="pricing-header">
+            <h3>VoltKit Go</h3>
+            <p class="pricing-sub">Perfect for short commutes &amp; casual riders</p>
+          </div>
+          <div class="pricing-price">£299</div>
+          <ul class="pricing-features">
+            <li>✅ 250W brushless hub motor</li>
+            <li>✅ 7.8 Ah battery — up to 25 miles</li>
+            <li>✅ 3-speed pedal assist</li>
+            <li>✅ USB-C charging</li>
+            <li>✅ IP65 weatherproof</li>
+            <li>✅ 1-year warranty</li>
+            <li>✅ Free UK delivery</li>
+            <li class="dim">— App connectivity</li>
+            <li class="dim">— Anti-theft alert</li>
+          </ul>
+          <a href="#order" class="btn btn-outline btn-full">Order Go Kit</a>
+        </div>
+
+        <div class="pricing-card pricing-popular">
+          <div class="popular-badge">Most Popular</div>
+          <div class="pricing-header">
+            <h3>VoltKit Pro</h3>
+            <p class="pricing-sub">Our best seller — the complete experience</p>
+          </div>
+          <div class="pricing-price">£399 <span class="was">£449</span></div>
+          <ul class="pricing-features">
+            <li>✅ 250W brushless hub motor</li>
+            <li>✅ 10.4 Ah battery — up to 40 miles</li>
+            <li>✅ 5-speed pedal assist + throttle</li>
+            <li>✅ USB-C fast charging (80% in 90 min)</li>
+            <li>✅ IP65 weatherproof</li>
+            <li>✅ 2-year warranty</li>
+            <li>✅ Free next-day UK delivery</li>
+            <li>✅ VoltKit app (iOS &amp; Android)</li>
+            <li>✅ Anti-theft alert</li>
+          </ul>
+          <a href="#order" class="btn btn-primary btn-full">Order Pro Kit — £399</a>
+        </div>
+
+        <div class="pricing-card">
+          <div class="pricing-header">
+            <h3>VoltKit Max</h3>
+            <p class="pricing-sub">Long-range riders &amp; daily commuters</p>
+          </div>
+          <div class="pricing-price">£549</div>
+          <ul class="pricing-features">
+            <li>✅ 250W torque-sensing motor</li>
+            <li>✅ 14 Ah dual battery — up to 65 miles</li>
+            <li>✅ 5-speed pedal assist + throttle</li>
+            <li>✅ USB-C fast charging (80% in 90 min)</li>
+            <li>✅ IP67 fully waterproof</li>
+            <li>✅ 2-year warranty</li>
+            <li>✅ Free next-day UK delivery</li>
+            <li>✅ VoltKit app (iOS &amp; Android)</li>
+            <li>✅ Anti-theft + GPS tracking</li>
+          </ul>
+          <a href="#order" class="btn btn-outline btn-full">Order Max Kit</a>
+        </div>
+
+      </div>
+      <p class="pricing-note">💳 Pay in 3 interest-free instalments with Klarna. 30-day returns. 2-year warranty on Pro &amp; Max.</p>
+    </div>
+  </section>
+
+  <!-- COMPARISON -->
+  <section class="section section-alt">
+    <div class="container">
+      <h2 class="section-title">VoltKit vs. Buying an E-Bike</h2>
+      <div class="comparison-table-wrap">
+        <table class="comparison-table">
+          <thead>
+            <tr>
+              <th></th>
+              <th class="highlight-col">⚡ VoltKit</th>
+              <th>New E-Bike</th>
+              <th>Other Conversion Kits</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td>Cost</td><td class="highlight-col">£299–£549</td><td>£800–£3,000+</td><td>£150–£600</td></tr>
+            <tr><td>Install time</td><td class="highlight-col">Under 10 minutes</td><td>N/A</td><td>2–4 hours + tools</td></tr>
+            <tr><td>Keep your existing bike</td><td class="highlight-col">✅ Yes</td><td>❌ No</td><td>✅ Yes</td></tr>
+            <tr><td>Remove for normal riding</td><td class="highlight-col">✅ Seconds</td><td>❌ No</td><td>⚠️ Difficult</td></tr>
+            <tr><td>App connectivity</td><td class="highlight-col">✅ Pro &amp; Max</td><td>Varies</td><td>Rarely</td></tr>
+            <tr><td>Anti-theft</td><td class="highlight-col">✅ Pro &amp; Max</td><td>Varies</td><td>❌ No</td></tr>
+            <tr><td>UK warranty</td><td class="highlight-col">Up to 2 years</td><td>1–2 years</td><td>3–12 months</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- REVIEWS -->
+  <section class="section" id="reviews">
+    <div class="container">
+      <h2 class="section-title">What UK Riders Are Saying</h2>
+      <div class="reviews-grid">
+        <div class="review-card">
+          <div class="stars">⭐⭐⭐⭐⭐</div>
+          <p>"I was sceptical it would be this easy. Fitted the Go kit to my old Boardman in about 8 minutes — including reading the instructions. The commute to work is 12 miles and I arrive without sweating. Absolutely brilliant."</p>
+          <div class="reviewer">
+            <div class="reviewer-avatar">JT</div>
+            <div>
+              <strong>James T.</strong><br/>
+              <small>Leeds • VoltKit Go</small>
+            </div>
+          </div>
+        </div>
+        <div class="review-card">
+          <div class="stars">⭐⭐⭐⭐⭐</div>
+          <p>"The removable battery is what sold it for me. At the weekend I take it off and just cycle normally. Best of both worlds. The app is genuinely useful too — I love tracking my range."</p>
+          <div class="reviewer">
+            <div class="reviewer-avatar">SR</div>
+            <div>
+              <strong>Sarah R.</strong><br/>
+              <small>Bristol • VoltKit Pro</small>
+            </div>
+          </div>
+        </div>
+        <div class="review-card">
+          <div class="stars">⭐⭐⭐⭐⭐</div>
+          <p>"I'm 62 and not techy at all. My son helped me set it up but it genuinely only took a few minutes. Hills that used to have me off and pushing are now a breeze. Wish I'd done it sooner."</p>
+          <div class="reviewer">
+            <div class="reviewer-avatar">MB</div>
+            <div>
+              <strong>Margaret B.</strong><br/>
+              <small>Edinburgh • VoltKit Go</small>
+            </div>
+          </div>
+        </div>
+        <div class="review-card">
+          <div class="stars">⭐⭐⭐⭐⭐</div>
+          <p>"Delivery was next day, packaging was excellent, and the kit itself is rock solid. Been using the Max kit for 4 months through rain and mud with zero issues. Customer service answered my question within 2 hours."</p>
+          <div class="reviewer">
+            <div class="reviewer-avatar">DK</div>
+            <div>
+              <strong>Dan K.</strong><br/>
+              <small>Manchester • VoltKit Max</small>
+            </div>
+          </div>
+        </div>
+        <div class="review-card">
+          <div class="stars">⭐⭐⭐⭐⭐</div>
+          <p>"Finally a conversion kit that doesn't look janky. The battery pod on the handlebar looks like it was designed to be there. My cycling club couldn't believe it wasn't an e-bike from the factory."</p>
+          <div class="reviewer">
+            <div class="reviewer-avatar">PH</div>
+            <div>
+              <strong>Phil H.</strong><br/>
+              <small>London • VoltKit Pro</small>
+            </div>
+          </div>
+        </div>
+        <div class="review-card">
+          <div class="stars">⭐⭐⭐⭐⭐</div>
+          <p>"Bought the Pro for my wife's hybrid. She's never been into cycling but now she goes out every day. The pedal assist is so smooth it doesn't feel like cheating — it just feels like having great legs."</p>
+          <div class="reviewer">
+            <div class="reviewer-avatar">AW</div>
+            <div>
+              <strong>Adam W.</strong><br/>
+              <small>Cardiff • VoltKit Pro</small>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ORDER SECTION -->
+  <section class="section section-alt" id="order">
+    <div class="container">
+      <h2 class="section-title">Order Your VoltKit</h2>
+      <p class="section-sub">Free next-day delivery across the UK. 30-day no-quibble returns. Secure checkout.</p>
+      <form class="order-form" id="order-form">
+        <div class="form-row">
+          <div class="form-group">
+            <label for="first-name">First Name</label>
+            <input type="text" id="first-name" name="first-name" placeholder="Thomas" required />
+          </div>
+          <div class="form-group">
+            <label for="last-name">Last Name</label>
+            <input type="text" id="last-name" name="last-name" placeholder="Travis" required />
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="email">Email Address</label>
+          <input type="email" id="email" name="email" placeholder="you@example.com" required />
+        </div>
+        <div class="form-group">
+          <label for="kit">Choose Your Kit</label>
+          <select id="kit" name="kit" required>
+            <option value="">— Select a kit —</option>
+            <option value="go">VoltKit Go — £299</option>
+            <option value="pro">VoltKit Pro — £399 (Most Popular)</option>
+            <option value="max">VoltKit Max — £549</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="wheel-size">Wheel Size</label>
+          <select id="wheel-size" name="wheel-size" required>
+            <option value="">— Select wheel size —</option>
+            <option value="26">26" (Mountain / Older bikes)</option>
+            <option value="275">27.5" (Modern mountain bikes)</option>
+            <option value="700c">700c (Road / Hybrid)</option>
+            <option value="29">29" (29er Mountain)</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="axle">Axle Type</label>
+          <select id="axle" name="axle" required>
+            <option value="">— Select axle type —</option>
+            <option value="qr">Quick Release (most common)</option>
+            <option value="thru">Thru-Axle (100mm)</option>
+            <option value="thru-110">Thru-Axle (110mm Boost)</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="postcode">UK Postcode</label>
+          <input type="text" id="postcode" name="postcode" placeholder="SW1A 1AA" required />
+        </div>
+        <button type="submit" class="btn btn-primary btn-lg btn-full">
+          Proceed to Secure Checkout →
+        </button>
+        <p class="form-note">🔒 Secured by 256-bit SSL. Pay by card or Klarna. You won't be charged until checkout.</p>
+      </form>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" id="faq">
+    <div class="container">
+      <h2 class="section-title">Frequently Asked Questions</h2>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q">Is VoltKit legal to use on UK roads?</button>
+          <div class="faq-a">Yes. VoltKit uses a 250W motor limited to 25 km/h (15.5 mph) assistance, which meets the UK EAPC (Electrically Assisted Pedal Cycle) regulations. You don't need a licence, registration, or insurance.</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q">Will it fit my bike?</button>
+          <div class="faq-a">VoltKit fits 99% of bikes with standard forks. We support quick-release and thru-axle in 26", 27.5", 700c, and 29" sizes. If you're unsure, email us with your bike model and we'll confirm within a few hours.</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q">Do I need any tools or mechanical skill?</button>
+          <div class="faq-a">No tools are required for the battery and bracket — they clip on magnetically. Swapping the front wheel uses the same quick-release lever your bike already has. If you can pump a tyre, you can install VoltKit.</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q">How long does the battery last?</button>
+          <div class="faq-a">The Go kit gives up to 25 miles, Pro up to 40 miles, and Max up to 65 miles per charge. Real-world range depends on terrain, rider weight, and assist level. The VoltKit app gives you a live range estimate as you ride.</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q">Can I charge the battery indoors?</button>
+          <div class="faq-a">Yes — that's the point. The battery unclips from the bike and charges via USB-C, just like your phone. Bring it into the office, charge it at your desk, and clip it back on when you leave.</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q">What's your returns policy?</button>
+          <div class="faq-a">We offer a 30-day no-quibble return policy. If you're not happy for any reason, contact us and we'll arrange a free collection and full refund. Pro and Max kits also come with a 2-year warranty.</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q">How long does delivery take?</button>
+          <div class="faq-a">All orders ship next working day from our UK warehouse. Standard delivery is free and arrives in 2–3 days. Next-day delivery is free on Pro and Max kits, or £5.99 on the Go kit.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FINAL CTA -->
+  <section class="cta-section">
+    <div class="container">
+      <h2>Ready to Electrify Your Ride?</h2>
+      <p>Join 15,000+ UK cyclists who've already made the switch. Free next-day delivery. 30-day returns.</p>
+      <a href="#order" class="btn btn-primary btn-lg">Get My VoltKit Today</a>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <div class="logo">⚡ VoltKit</div>
+        <p>Making electric cycling accessible to everyone in the UK.</p>
+        <div class="social-links">
+          <a href="#">Instagram</a>
+          <a href="#">TikTok</a>
+          <a href="#">YouTube</a>
+          <a href="#">Facebook</a>
+        </div>
+      </div>
+      <div class="footer-links">
+        <h4>Shop</h4>
+        <a href="#">VoltKit Go</a>
+        <a href="#">VoltKit Pro</a>
+        <a href="#">VoltKit Max</a>
+        <a href="#">Accessories</a>
+      </div>
+      <div class="footer-links">
+        <h4>Support</h4>
+        <a href="#">Installation Guides</a>
+        <a href="#">Compatibility Checker</a>
+        <a href="#">Warranty</a>
+        <a href="#">Contact Us</a>
+      </div>
+      <div class="footer-links">
+        <h4>Company</h4>
+        <a href="#">About VoltKit</a>
+        <a href="#">Sustainability</a>
+        <a href="#">Affiliates</a>
+        <a href="#">Press</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 VoltKit Ltd. Registered in England & Wales. All prices include VAT.</p>
+      <div>
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms of Service</a>
+        <a href="#">Cookie Settings</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
